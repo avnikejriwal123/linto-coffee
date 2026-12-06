@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+*.log
+.env*
+# original supplied files (kept locally, copies live in reference/)
+/PHOTO-*.jpg
+/cafe menu.pdf
+.claude/
